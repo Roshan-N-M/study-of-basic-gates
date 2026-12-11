@@ -101,5 +101,3 @@ Program for logic gates and verify its truth table in quartus using Verilog prog
 **Result:**
 
 study and verify the truth table of logic gates in Quartus II using Verilog programming was successfully executed
-
-
